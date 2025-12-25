@@ -7,3 +7,5 @@ uvicorn
 streamlit
 plotly
 joblib
+torch
+torchvision
