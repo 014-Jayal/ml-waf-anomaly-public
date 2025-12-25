@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+shap
+fastapi
+uvicorn
+streamlit
+plotly
+joblib
