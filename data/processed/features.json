@@ -1,0 +1,962 @@
+[
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 9,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 5,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 10,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 26,
+    "num_params": 2,
+    "special_char_count": 3,
+    "sql_keyword_count": 1,
+    "entropy": 3.767183467891461
+  },
+  {
+    "url_length": 6,
+    "payload_length": 11,
+    "num_params": 1,
+    "special_char_count": 7,
+    "sql_keyword_count": 1,
+    "entropy": 2.6635327548042547
+  },
+  {
+    "url_length": 6,
+    "payload_length": 11,
+    "num_params": 1,
+    "special_char_count": 7,
+    "sql_keyword_count": 1,
+    "entropy": 2.6635327548042547
+  },
+  {
+    "url_length": 6,
+    "payload_length": 11,
+    "num_params": 1,
+    "special_char_count": 7,
+    "sql_keyword_count": 1,
+    "entropy": 2.6635327548042547
+  },
+  {
+    "url_length": 6,
+    "payload_length": 11,
+    "num_params": 1,
+    "special_char_count": 7,
+    "sql_keyword_count": 1,
+    "entropy": 2.6635327548042547
+  },
+  {
+    "url_length": 6,
+    "payload_length": 23,
+    "num_params": 1,
+    "special_char_count": 9,
+    "sql_keyword_count": 1,
+    "entropy": 3.74095326040484
+  },
+  {
+    "url_length": 6,
+    "payload_length": 23,
+    "num_params": 1,
+    "special_char_count": 9,
+    "sql_keyword_count": 1,
+    "entropy": 3.74095326040484
+  },
+  {
+    "url_length": 6,
+    "payload_length": 23,
+    "num_params": 1,
+    "special_char_count": 9,
+    "sql_keyword_count": 1,
+    "entropy": 3.74095326040484
+  },
+  {
+    "url_length": 6,
+    "payload_length": 23,
+    "num_params": 1,
+    "special_char_count": 9,
+    "sql_keyword_count": 1,
+    "entropy": 3.74095326040484
+  },
+  {
+    "url_length": 6,
+    "payload_length": 11,
+    "num_params": 1,
+    "special_char_count": 7,
+    "sql_keyword_count": 1,
+    "entropy": 2.6635327548042547
+  },
+  {
+    "url_length": 6,
+    "payload_length": 11,
+    "num_params": 1,
+    "special_char_count": 7,
+    "sql_keyword_count": 1,
+    "entropy": 2.6635327548042547
+  },
+  {
+    "url_length": 6,
+    "payload_length": 23,
+    "num_params": 1,
+    "special_char_count": 9,
+    "sql_keyword_count": 1,
+    "entropy": 3.74095326040484
+  },
+  {
+    "url_length": 6,
+    "payload_length": 11,
+    "num_params": 1,
+    "special_char_count": 7,
+    "sql_keyword_count": 1,
+    "entropy": 2.6635327548042547
+  },
+  {
+    "url_length": 6,
+    "payload_length": 30,
+    "num_params": 1,
+    "special_char_count": 10,
+    "sql_keyword_count": 2,
+    "entropy": 3.739572261986723
+  },
+  {
+    "url_length": 6,
+    "payload_length": 23,
+    "num_params": 1,
+    "special_char_count": 9,
+    "sql_keyword_count": 1,
+    "entropy": 3.74095326040484
+  },
+  {
+    "url_length": 6,
+    "payload_length": 11,
+    "num_params": 1,
+    "special_char_count": 7,
+    "sql_keyword_count": 1,
+    "entropy": 2.6635327548042547
+  },
+  {
+    "url_length": 6,
+    "payload_length": 30,
+    "num_params": 1,
+    "special_char_count": 10,
+    "sql_keyword_count": 2,
+    "entropy": 3.739572261986723
+  },
+  {
+    "url_length": 6,
+    "payload_length": 11,
+    "num_params": 1,
+    "special_char_count": 7,
+    "sql_keyword_count": 1,
+    "entropy": 2.6635327548042547
+  },
+  {
+    "url_length": 6,
+    "payload_length": 11,
+    "num_params": 1,
+    "special_char_count": 7,
+    "sql_keyword_count": 1,
+    "entropy": 2.6635327548042547
+  },
+  {
+    "url_length": 6,
+    "payload_length": 30,
+    "num_params": 1,
+    "special_char_count": 10,
+    "sql_keyword_count": 2,
+    "entropy": 3.739572261986723
+  },
+  {
+    "url_length": 6,
+    "payload_length": 30,
+    "num_params": 1,
+    "special_char_count": 10,
+    "sql_keyword_count": 2,
+    "entropy": 3.739572261986723
+  }
+]
